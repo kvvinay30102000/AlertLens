@@ -1,0 +1,15 @@
+# Secrets: never commit
+.env
+
+# Virtual environment (rebuilt from requirements.txt)
+.venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Streamlit local secrets
+.streamlit/secrets.toml
+
+# OS clutter
+.DS_Store
