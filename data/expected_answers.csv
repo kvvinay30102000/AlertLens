@@ -1,0 +1,16 @@
+alert_id,expected_severity,expected_verdict,expected_mitre_id,notes
+A001,High,true_positive,T1110.001,58 failed logons for one user from external IP in 4 min; wrong password (user exists); no success seen
+A002,High,true_positive,T1110.003,One external IP tried 41 different users once each with a common password; spraying pattern
+A003,Critical,true_positive,T1110.001,37 failures then RDP success (LogonType 10) from same external IP plus admin privileges (4672); account likely compromised (T1078)
+A004,Critical,true_positive,T1059.001,Word macro from .docm spawned hidden encoded PowerShell that downloads a script; phishing attachment (T1566.001) + obfuscation (T1027)
+A005,Critical,true_positive,T1136.001,New account created at 02:14 and added to Administrators with no change ticket; persistence + privilege escalation (T1098)
+A006,Medium,true_positive,T1204.002,Real Emotet file but quarantined and never executed; confirm no other copies or related activity
+A007,High,true_positive,T1566.002,User clicked look-alike credential phishing link (SPF fail) and click was allowed; check if password was entered
+A008,Low,true_positive,T1046,External port scan of 1024 ports fully denied by firewall; common internet noise; no follow-up access seen
+A009,High,needs_investigation,T1078.004,Erlangen then Singapore 25 min apart from unknown device; could be token theft or VPN; confirm with user
+A010,Critical,true_positive,T1571,Fake svchost.exe in AppData beacons to external IP on port 4444 every 60s; likely C2 + masquerading (T1036.005)
+A011,Critical,true_positive,T1003.001,rundll32 comsvcs.dll MiniDump of LSASS; credential dumping on same host and user as A003
+A012,High,true_positive,T1053.005,Task disguised with Microsoft-like name runs exe from C:\Users\Public at logon with highest privileges
+A013,Low,false_positive,N/A,Internal vulnerability scanner within approved change window CHG-1042; authorised activity
+A014,Low,false_positive,N/A,3 typos at the keyboard (LogonType 2) then success; normal user behaviour
+A015,Low,false_positive,N/A,Account created by IT admin for new starter with HR ticket HR-2291; legitimate onboarding
