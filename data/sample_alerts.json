@@ -127,7 +127,7 @@
     "host": "FW-CORE-01",
     "user": "svc_nessus",
     "src_ip": "10.0.9.15",
-    "raw_log": "src_ip=10.0.9.15 src_host=VS-SCAN-01 dst_net=10.0.20.0/24 protocol=TCP distinct_dst_ports=1000 time_window=15m action=allow scheduled_job=Weekly-Vuln-Scan change_ticket=CHG-1042 (approved, window Thu 19:00-23:00)"
+    "raw_log": "src_ip=10.0.9.15 src_host=VS-SCAN-01 dst_net=10.0.20.0/24 protocol=TCP distinct_dst_ports=1000 time_window=15m action=allow scheduled_job=Weekly-Vuln-Scan change_ticket=CHG-1042 (approved, window Fri 19:00-23:00 UTC)"
   },
   {
     "alert_id": "A014",
